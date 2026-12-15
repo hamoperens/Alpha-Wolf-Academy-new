@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b32">
+  <meta name="description" content="طرق الدفع والتحويل عبر InstaPay أو أرقام الهاتف.">
+  <title>TapPy | طرق الدفع</title>
+  <style>
+    :root{--navy:#071b32;--navy2:#0b2947;--cyan:#16b9e8;--blue:#087fc0;--muted:#9eb4c8;--white:#f6fbff}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;color:var(--white);
+      background:radial-gradient(ellipse at 50% -10%,#164c70 0,transparent 48%),linear-gradient(155deg,#061426,#0a2540 58%,#061629);
+      display:flex;justify-content:center;padding:28px 16px 42px;overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;width:240px;height:240px;border-radius:50%;filter:blur(90px);opacity:.17;pointer-events:none}
+    body:before{background:#08b9e8;top:28%;right:-130px}body:after{background:#087fc0;bottom:0;left:-140px}
+    .wrap{width:min(100%,480px);position:relative;z-index:1}
+    .topline{display:flex;align-items:center;justify-content:center;gap:9px;color:#b9d6e9;font-size:12px;letter-spacing:2px;margin:3px 0 22px}
+    .topline:before,.topline:after{content:"";height:1px;width:42px;background:linear-gradient(90deg,transparent,#2b9bc9)}
+    .topline:after{transform:scaleX(-1)}
+    .card{border:1px solid rgba(151,211,239,.18);background:linear-gradient(145deg,rgba(18,54,82,.88),rgba(7,27,49,.94));border-radius:27px;box-shadow:0 24px 70px rgba(0,0,0,.35);overflow:hidden}
+    .hero{text-align:center;padding:28px 24px 24px;position:relative}
+    .hero:after{content:"";position:absolute;top:0;left:18%;right:18%;height:1px;background:linear-gradient(90deg,transparent,#35c6ef,transparent)}
+    .avatar{width:154px;height:154px;border-radius:25px;background:#fff;margin:0 auto 18px;display:grid;place-items:center;overflow:hidden;box-shadow:0 10px 35px rgba(0,0,0,.24);border:1px solid rgba(255,255,255,.55)}
+    .avatar img{width:100%;height:100%;object-fit:contain}
+    h1{font-size:27px;margin:0 0 7px;font-weight:750;letter-spacing:.2px}
+    .subtitle{margin:0;color:#a9c4d7;font-size:14px}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(154,211,238,.2),transparent);margin:0 24px}
+    .content{padding:24px}
+    .section-title{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:16px;font-weight:700}
+    .section-title .icon{width:31px;height:31px;border-radius:10px;display:grid;place-items:center;background:rgba(22,185,232,.13);color:#4bd3f5}
+    .insta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:16px;text-decoration:none;color:#041b2c;font-weight:800;font-size:17px;background:linear-gradient(105deg,#45d5f2,#13a9df 58%,#0787c8);box-shadow:0 9px 24px rgba(0,160,220,.2);transition:.2s}
+    .insta:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .insta svg{width:22px;height:22px}
+    .hint{color:#9eb8cb;font-size:12px;text-align:center;margin:10px 0 23px}
+    .numbers{display:grid;gap:10px}
+    .number{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px;border:1px solid rgba(151,211,239,.15);border-radius:14px;background:rgba(3,19,35,.42);color:#f3fbff}
+    .number .label{font-size:11px;color:#91adc2;margin-bottom:3px}
+    .number strong{font-size:17px;letter-spacing:.7px;direction:ltr;display:block;text-align:right}
+    .copy{border:1px solid rgba(61,195,231,.35);background:rgba(14,126,169,.15);color:#75def5;border-radius:10px;padding:9px 12px;font:inherit;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
+    .copy:active{transform:scale(.96)}
+    .foot{text-align:center;color:#7898af;font-size:11px;padding:18px 10px 0}
+    .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e9fbff;color:#06304a;padding:11px 18px;border-radius:30px;font-size:13px;font-weight:700;box-shadow:0 8px 30px #0005;transition:.25s;z-index:5}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:380px){.content{padding:19px}.hero{padding:24px 18px}.avatar{width:138px;height:138px}h1{font-size:24px}.number strong{font-size:15px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topline">TAPPY · PAYMENT</div>
+    <section class="card">
+      <header class="hero">
+        <div class="avatar"><img src="profile.jpg" alt="TapPy"></div>
+        <h1>TapPy</h1>
+        <p class="subtitle">اختار طريقة الدفع المناسبة ليك</p>
+      </header>
+      <div class="divider"></div>
+      <div class="content">
+        <h2 class="section-title"><span class="icon">↗</span> الدفع عن طريق إنستا باي</h2>
+        <a class="insta" href="https://ipn.eg/S/mohamed_hisham44/instapay/0onCuC" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.5 2.5 5 13h6l-.5 8.5L19 11h-6l.5-8.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          ادفع باستخدام InstaPay
+        </a>
+        <p class="hint">اضغط على الزر للانتقال إلى رابط الدفع</p>
+
+        <h2 class="section-title"><span class="icon">▣</span> التحويل على رقم الهاتف</h2>
+        <div class="numbers">
+          <div class="number"><div><div class="label">رقم الهاتف الأول</div><strong>01211432969</strong></div><button class="copy" data-copy="01211432969">نسخ الرقم</button></div>
+          <div class="number"><div><div class="label">رقم الهاتف الثاني</div><strong>01279520980</strong></div><button class="copy" data-copy="01279520980">نسخ الرقم</button></div>
+          <div class="number"><div><div class="label">رقم الهاتف الثالث</div><strong>0121111115</strong></div><button class="copy" data-copy="0121111115">نسخ الرقم</button></div>
+        </div>
+      </div>
+    </section>
+    <footer class="foot">TapPy · طرق دفع سهلة وسريعة</footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite">تم نسخ الرقم</div>
+  <script>
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    document.querySelectorAll('[data-copy]').forEach(button => {
+      button.addEventListener('click', async () => {
+        const value = button.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(value);
+        } catch (e) {
+          const field = document.createElement('textarea');
+          field.value = value; field.style.position = 'fixed'; field.style.opacity = '0';
+          document.body.appendChild(field); field.select(); document.execCommand('copy'); field.remove();
+        }
+        toast.textContent = 'تم نسخ الرقم ' + value;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 1900);
+      });
+    });
+  </script>
+</body>
+</html>
